@@ -1,3 +1,7 @@
+## Unreleased
+Deprecated: this plugin is no longer maintained. It relies on TLS certificate pinning and will stop
+connecting to Doordeck once Doordeck's certificates change. Migrate to `doordeck_headless_sdk_flutter`.
+
 ## 2.3.2
 Changed iOS library's reference folder "Aux" to "_Aux" for Windows compatibility
 

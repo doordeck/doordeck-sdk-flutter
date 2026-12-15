@@ -1,5 +1,5 @@
 name: doordeck_flutter_plugin
-description: Flutter Plugin for the Doordeck's SDKs
+description: "Deprecated and no longer maintained. Flutter Plugin for the Doordeck's SDKs; migrate to doordeck_headless_sdk_flutter."
 version: 2.3.2
 homepage: https://github.com/doordeck/doordeck-sdk-flutter
 
