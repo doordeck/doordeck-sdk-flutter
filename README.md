@@ -1,3 +1,15 @@
+> **Deprecated: this plugin is no longer maintained.**
+>
+> It relies on TLS certificate pinning, so it will stop connecting to Doordeck once Doordeck's
+> certificates change. Please migrate:
+>
+> - **Without UI:** the [Doordeck Headless SDK for Flutter](https://github.com/doordeck/doordeck-headless-sdk-flutter)
+>   ([`doordeck_headless_sdk_flutter`](https://pub.dev/packages/doordeck_headless_sdk_flutter) on pub.dev).
+>   It is not a drop-in replacement: its API is different (for example, `setAuthToken` and
+>   `unlockDevice` instead of `initDoordeck` and `showUnlock`), so follow its
+>   [README](https://github.com/doordeck/doordeck-headless-sdk-flutter#readme) to set it up.
+> - **With UI:** a new Flutter UI plugin built on the Headless SDK is being published as the
+>   replacement for this one.
 
 # doordeck_flutter_plugin  
   
